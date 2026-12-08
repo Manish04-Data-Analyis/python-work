@@ -33,7 +33,6 @@ def submit():
         cursor.execute("INSERT INTO hospital (fullname,dob,gender,mobile,email,address,disease,doa,dod) VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s)",(fname,f"{day}-{month}-{year}",gender,mobile,email,address,disease,f"{day}-{month}-{year}",f"{day}-{month}-{year}"))
         mydb.commit()
         messagebox.showinfo("Success","Data inserted successfully")
-        
 
 
 
@@ -130,11 +129,7 @@ Button(root,text="Submit",font=("univers","30"),fg="black",bg="red",command=subm
 Button(root,text="Read",font=("univers","30"),fg="black",bg="red").place(x=200,y=550)
 Button(root,text="Update",font=("univers","30"),fg="black",bg="red").place(x=360,y=550)
 Button(root,text="Delete",font=("univers","30"),fg="black",bg="red").place(x=550,y=550)
-Button(root,text="Search",font=("univers","30"),fg=
-"black",bg="red").place(x=730,y=550)
+Button(root,text="Search",font=("univers","30"),fg="black",bg="red").place(x=730,y=550)
 
 
 root.mainloop()
-
-
-
